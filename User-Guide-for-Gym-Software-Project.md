@@ -14,6 +14,9 @@ Motivational Quotes: Display random motivational quotes to inspire users and kee
 
 This app serves as an all-in-one platform for managing fitness routines, monitoring progress, and inspiring the user
 
+** User guide**
+![](![image](https://github.com/user-attachments/assets/b1d8ff11-3a90-41f9-bf92-a6d0c6adb364))
+
 
 
 
