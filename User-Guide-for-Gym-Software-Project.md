@@ -8,11 +8,18 @@ Daily Check-Ins: Track gym attendance and consistency with daily check-ins.
 
 Personalized Profiles: Users can customize their profile to track progress and set goals.
 
-Progress Dashboards: Visualize workout progress, achievements, and goal completion.
-
 Motivational Quotes: Display random motivational quotes to inspire users and keep them motivated.
 
 This app serves as an all-in-one platform for managing fitness routines, monitoring progress, and inspiring the user
+
+![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRobe8FfcBWfmEdUZczzCGYFqDunnuUsQFrrA&s)
+
+
+
+
+
+
+
 
 
 
