@@ -17,6 +17,19 @@ This app serves as an all-in-one platform for managing fitness routines, monitor
 
 ## **** User guide****
 
+## Navigation
+![image](https://imgur.com/eTyxa3R)
+use the **side menu** to access: 
+
+🏠 Home (Tabs Page)
+
+💪 Workouts
+
+📓 Profile
+
+✅ Check-In
+
+A universal Home button is available in the app header to return to the dashboard anytime.
 
 
 
